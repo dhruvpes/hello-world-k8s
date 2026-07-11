@@ -1,0 +1,12 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: hello-world-job
+spec:
+  template:
+    spec:
+      containers:
+      - name: hello-world
+        image: hello_world-py:latest
+        imagePullPolicy: Never
+      restartPolicy: Never
